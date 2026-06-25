@@ -1,0 +1,7 @@
+id,nama,umur,nilai_ujian,tanggal_masuk,kota_asal
+101,Ali Al Amin,17,85.5,2026-01-15,Bandung
+102,Fadli,18,,2026-01-16,Jakarta
+103,Irsyad,,90.0,2026-01-15,Bandung
+104,Parhan,17,78.0,,Surabaya
+105,Adril,19,88.5,2026-01-17,
+106,Alfandi,17,salah_input,2026-01-18,Garsel
